@@ -1,1 +1,1 @@
-Happy roar is the next gen e-Commerce website and the brainchild of Raghu Ram Middle provides an excellent **[online shopping](http://happyroar.com/)** experience for the customers
+Happyroar.com, the next gen e-Commerce website which provides excellent  **[online shopping](http://happyroar.com/)** experience for the customers. We know about the customers, know you very well, and offer every bit to make you satisfied. Our large product portfolios, discounted prices, special offers and deals, deliveries, etc. are offered specifically to cater your needs.
